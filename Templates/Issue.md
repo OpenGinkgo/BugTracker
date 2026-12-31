@@ -1,5 +1,5 @@
 ### Project / Repository
-*(e.g., Ubuntu Touch, Kernel, Recovery, etc.)*
+*(e.g., Droidian, Halium Kernel, etc.)*
 
 ### Device Variant
 - [ ] Redmi Note 8 (`ginkgo`)
